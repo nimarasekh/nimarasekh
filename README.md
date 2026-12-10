@@ -6,8 +6,9 @@ There I am a mathematician primarily interested in understanding the role of *eq
 
 I believe formalization of matheamtics via proof assistants can be an important step towards better understanding homotopy theory. As a result, I have contributed to various formalization projects, including contributions to [Coq UniMath](https://github.com/UniMath/UniMath) and [Rzk](https://github.com/rzk-lang). My GitHub repo contains content from both mathematics and computer science:
 
+<!--
 1. **Teaching Lean:** In Summer 2026 I am teaching an introductory course on Lean with a lot of [course material](https://github.com/nimarasekh/Formalization-SoSe26).
-
+-->
 
 More general information about me and my work can be found on my [Academic Webpage](https://nimarasekh.github.io).
 
